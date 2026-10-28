@@ -1,4 +1,4 @@
-# Telegram-based control for IoT Devices and Sensors
+# Telegram-based Control for IoT Devices and Sensors
 
 The NodeMCU V1.0 is an ESP8266-based development board used as a microcontroller. It features built-in Wi-Fi, GPIO pins, and USB connectivity, making it perfect for prototyping connected devices.
 
